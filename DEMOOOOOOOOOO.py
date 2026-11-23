@@ -2,7 +2,7 @@ https://drive.google.com/drive/folders/1LhzCHgvDOZKifZ2q5uZkUXIuFgrBreIA?usp=sha
 # ============================================================
 # PSJ TOOL - IMPORT NASTRAN + MASS MEASURE + EXPORT CSV
 # ============================================================
-
+https://drive.google.com/drive/folders/1Cg7e_K_71CLU4FHyJTx0DovnsIUjdwPM
 import os
 import csv
 
