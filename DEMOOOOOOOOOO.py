@@ -1,4 +1,6 @@
 https://drive.google.com/drive/folders/1LhzCHgvDOZKifZ2q5uZkUXIuFgrBreIA?usp=sharing
+
+### FRACTURE: https://docs.google.com/presentation/d/1Q97FYoCvwIILhWYaTS6jKBlYH8wrN90Z/edit?usp=sharing&ouid=112524615594328216750&rtpof=true&sd=true
 # ============================================================
 # PSJ TOOL - IMPORT NASTRAN + MASS MEASURE + EXPORT CSV
 # ============================================================
